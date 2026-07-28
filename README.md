@@ -49,4 +49,4 @@ Python (pandas, PM4Py), DuckDB, bpmn.io, Power BI, Excel.
 ## Author
 
 Sirine Ben Dhiab — engineering graduate working toward business analysis
-and functional consulting. [LinkedIn](#) · [Full write-up](#)
+and functional consulting. [LinkedIn](www.linkedin.com/in/sirinebendhiab)
