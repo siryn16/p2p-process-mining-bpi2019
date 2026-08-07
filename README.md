@@ -29,11 +29,13 @@ https://doi.org/10.4121/uuid:d06aff4b-79f0-45e6-8ec8-e19730c248f1
 
 ## Repository structure
 
-notebooks/ loading and validation, process discovery,
-conformance checking, analysis and charts
-sql/ the query pack, written for DuckDB
-outputs/ exported diagrams, BPMN files, dashboard
-data/ not tracked — download the log from 4TU
+| File | Contents |
+|---|---|
+| `01_load_and_validate.ipynb` | Load, validation against published figures, data quality, flow segmentation, activity mapping |
+| `02_discovery_and_variants.ipynb` | Variant analysis and process discovery per flow — answers Q1 |
+| `outputs/` | Discovered BPMN models |
+
+Raw event log not included — download from the 4TU link above.
 
 ## Tools
 
